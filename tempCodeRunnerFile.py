@@ -1,0 +1,1 @@
+print(chr(U+1F495))
